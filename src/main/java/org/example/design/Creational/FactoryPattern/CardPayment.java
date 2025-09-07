@@ -1,2 +1,8 @@
-package org.example.design.Creational.FactoryPattern;public class CardPayment {
+package org.example.design.Creational.FactoryPattern;
+
+public class CardPayment implements Payment{
+    @Override
+    public void pay(double amount) {
+        System.out.println("Paid ₹" + amount + " using Card.");
+    }
 }
